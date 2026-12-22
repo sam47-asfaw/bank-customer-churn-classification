@@ -1,0 +1,59 @@
+{
+  "cross_validation": {
+    "Always predict the average": {
+      "roc_auc": 0.5,
+      "std": 0.0
+    },
+    "Logistic regression": {
+      "roc_auc": 0.7539,
+      "std": 0.0154
+    },
+    "Random forest": {
+      "roc_auc": 0.8591,
+      "std": 0.0119
+    },
+    "Gradient boosting": {
+      "roc_auc": 0.8677,
+      "std": 0.0084
+    }
+  },
+  "test": {
+    "customers": 2000,
+    "churn_rate": 0.204,
+    "roc_auc": 0.8566,
+    "average_precision": 0.6947,
+    "brier": 0.1044,
+    "threshold": 0.29,
+    "precision": 0.5791,
+    "recall": 0.6103,
+    "accuracy": 0.83,
+    "confusion": {
+      "left_and_flagged": 249,
+      "left_but_missed": 159,
+      "stayed_but_flagged": 181,
+      "stayed_and_not_flagged": 1411
+    },
+    "calibration": [
+      {
+        "predicted": 0.024,
+        "actual": 0.022
+      },
+      {
+        "predicted": 0.053,
+        "actual": 0.055
+      },
+      {
+        "predicted": 0.104,
+        "actual": 0.11
+      },
+      {
+        "predicted": 0.213,
+        "actual": 0.233
+      },
+      {
+        "predicted": 0.613,
+        "actual": 0.6
+      }
+    ]
+  }
+}
